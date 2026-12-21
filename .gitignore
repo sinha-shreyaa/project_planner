@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+.DS_Store
+INTERVIEW_PREP.md
+
+.impeccable/
+PRODUCT.md
+DESIGN.md
